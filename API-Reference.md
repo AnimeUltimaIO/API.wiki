@@ -32,3 +32,27 @@ Same response as above.
 Same response as above.  
 
 ***
+
+## Episodes  
+
+**Get Episode List**  
+
+    GET http://api.animeultima.io/episodes/list/ANIME_ID  
+
+Gets a list of episodes from an anime.  
+
+**id:** Episode ID  
+**episode_num:** Episode number  
+**status:** Status of the episode. **aired** or **upcoming** episode.  
+**timestamp:** UNIX timestamp when the episode has been added to AnimeUltima  
+**views:** View count for the episode.  
+**airdate:** Date the actual episode was aired on Japanese television.  
+
+
+## Video
+  
+**Get the video**  
+
+    GET http://api.animeultima.io/ANIME_ID/EPISODE_NUM  
+
+Returns the path to the mp4 file for that episode.
