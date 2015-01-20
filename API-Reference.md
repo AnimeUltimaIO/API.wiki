@@ -49,6 +49,16 @@ Gets a list of episodes from an anime.
 **airdate:** Date the actual episode was aired on Japanese television.  
 
 
+**Get the last x episodes added to AU**  
+
+    GET http://api.animeultima.io/episodes/newepisodes/COUNT  
+
+Gets the latest releases on AU. The ones present on the frontpage.  
+
+**anime_id:** ID of the anime.  
+**episode_num:** Episode number.  
+**  
+
 ## Video
   
 **Get the video**  
